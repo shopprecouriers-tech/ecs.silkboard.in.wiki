@@ -1,4 +1,4 @@
-# How to Use github issues and pull requests with milestones and labels
+### How to Use github issues and pull requests with milestones and labels
 
 https://github.com/metabase/metabase/labels
 
